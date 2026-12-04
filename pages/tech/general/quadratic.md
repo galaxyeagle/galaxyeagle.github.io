@@ -33,8 +33,6 @@ date : 2026-12-04
   - [1. Motion and Gravity: Predicting the Arc of a Projectile](#1-motion-and-gravity-predicting-the-arc-of-a-projectile)
   - [2. Human Performance: Finding Your Daily Productivity Sweet Spot](#2-human-performance-finding-your-daily-productivity-sweet-spot)
   - [3. Medicine and Pharmacology: Designing a Safe Therapeutic Window](#3-medicine-and-pharmacology-designing-a-safe-therapeutic-window)
-- [Summary Comparison](#summary-comparison)
-- [Conclusion](#conclusion)
 
 ***
 
@@ -71,7 +69,7 @@ When you throw or kick a ball upward, your initial force gives it a steady upwar
 
 $$h(t) = -5t^2 + 20t$$
 
-<img width="720" height="432" alt="image" style="float: left;" src="https://github.com/user-attachments/assets/da8a9d9b-d9ac-4013-b144-c4e3f8668db8" />
+<img width="720" height="432" alt="image" src="https://github.com/user-attachments/assets/da8a9d9b-d9ac-4013-b144-c4e3f8668db8" />
 
 * **The Roots ($$t = 0\text{s}$$ and $$t = 4\text{s}$$):** Setting $$h(t) = 0$$ solves for the exact moments the ball leaves the ground and lands back on the turf.
 * **The Vertex ($$t = 2\text{s}, h = 20\text{m}$$):** Right at the halfway mark, upward velocity and downward gravity briefly balance out, revealing the exact peak height of the shot.
@@ -88,7 +86,7 @@ When you sit down to study or build a project, every focused hour adds to your p
 
 $$P(h) = -h^2 + 12h \quad \text{or in vertex form:} \quad P(h) = -(h - 6)^2 + 36$$
 
-<img width="720" height="432" alt="image" style="float: left;" src="https://github.com/user-attachments/assets/685cc24b-b7f2-4086-8d35-c38dfea9ad56" />
+<img width="720" height="432" alt="image" src="https://github.com/user-attachments/assets/685cc24b-b7f2-4086-8d35-c38dfea9ad56" />
 
 * **The Vertex ($$h = 6\text{ hours}$$):** Your net productive output peaks at a specific daily sweet spot (`36` units). Beyond that vertex, fatigue causes mistakes that eat into the work you already finished.
 * **The Burnout Root ($$h = 12\text{ hours}$$):** Grinding non-stop until your curve hits the horizontal axis means spending an entire day at your desk for **zero net progress**.
@@ -105,7 +103,7 @@ A pill only helps you while its concentration stays inside a **therapeutic windo
 
 $$C(t) = -0.5t^2 + 6t - 10$$
 
-<img width="720" height="432" alt="image" style="float: left;" src="https://github.com/user-attachments/assets/a705100f-ade2-443b-9ed0-105f7ed2f835" />
+<img width="720" height="432" alt="image" src="https://github.com/user-attachments/assets/a705100f-ade2-443b-9ed0-105f7ed2f835" />
 
 * **The First Root ($$t = 2\text{ hours}$$):** The exact moment the concentration crosses the minimum effective threshold (`0 mg/L`) and you actually start feeling relief.
 * **The Vertex ($$t = 6\text{ hours}$$):** The peak concentration (`8 mg/L` above threshold) in your bloodstream, which doctors verify stays safely below toxic levels.
