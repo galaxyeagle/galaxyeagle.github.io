@@ -146,7 +146,7 @@ Two important techniques are Q-switching and mode-locking.
 
 In Q-switching, energy is initially accumulated in the gain medium while the resonator is prevented from sustaining strong laser oscillation. When the cavity is switched to a high-Q condition, the stored energy is released rapidly as an intense pulse.
 
-Mode-locking works differently. It establishes fixed phase relationships between different longitudinal modes of the optical resonator. Their constructive interference produces extremely short pulses, sometimes lasting only femtoseconds (\(10^{-15}\) seconds).
+Mode-locking works differently. It establishes fixed phase relationships between different longitudinal modes of the optical resonator. Their constructive interference produces extremely short pulses, sometimes lasting only femtoseconds $$(10^{-15}$$ seconds).
 
 These ultrashort pulses allow scientists to investigate chemical reactions and other processes occurring on incredibly short timescales.
 
